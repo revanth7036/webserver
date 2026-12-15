@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fashion World</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+        /* Header */
+        header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #444;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Welcome section */
+        .welcome {
+            background-color: lightpink;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .welcome h2 {
+            font-size: 30px;
+        }
+
+        /* Products */
+        .products {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .product {
+            background-color: white;
+            display: inline-block;
+            width: 200px;
+            margin: 15px;
+            padding: 15px;
+            border: 1px solid gray;
+            border-radius: 10px;
+        }
+
+        .product img {
+            width: 180px;
+            height: 180px;
+        }
+
+        .product button {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+
+        .product button:hover {
+            background-color: orange;
+        }
+
+        /* About */
+        .about {
+            background-color: lightgray;
+            padding: 30px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>FASHION WORLD</h1>
+        <p>Your Style, Your Fashion</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Welcome -->
+    <div class="welcome" id="home">
+        <h2>Welcome to Fashion World</h2>
+        <p>Discover the Latest Fashion Trends</p>
+        <h3>New Collection Available Now!</h3>
+    </div>
+
+    <!-- Products -->
+    <div class="products" id="products">
+
+        <h2>Our Products</h2>
+
+        <div class="product">
+            <img src="https://placehold.co/180x180?text=T-Shirt">
+            <h3>T-Shirt</h3>
+            <p>Price: Rs. 500</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://placehold.co/180x180?text=Jeans">
+            <h3>Jeans</h3>
+            <p>Price: Rs. 1000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://placehold.co/180x180?text=Shirt">
+            <h3>Shirt</h3>
+            <p>Price: Rs. 700</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://placehold.co/180x180?text=Jacket">
+            <h3>Jacket</h3>
+            <p>Price: Rs. 1500</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+    <!-- About -->
+    <div class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            Fashion World is a clothing store.
+            We provide stylish and comfortable clothes
+            at affordable prices.
+        </p>
+    </div>
+
+    <!-- Contact -->
+    <div class="about" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: fashionworld@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: India</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright 2026 Fashion World</p>
+        <p>All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
